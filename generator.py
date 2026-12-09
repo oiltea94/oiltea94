@@ -58,13 +58,6 @@ METRICS = [
     ("04 · LANGUAGES", "5", "JS · Java · Python · HTML"),
 ]
 
-BUTTONS = [
-    ("profile", "GITHUB PROFILE", "https://github.com/oiltea94", True),
-    ("dbeaver", "DBEAVER LICENSE", "https://github.com/oiltea94/dbeaver-license", False),
-    ("skills", "AGENT SKILLS", "https://github.com/oiltea94/agent-skill-localizer", False),
-    ("bruno", "BRUNO LAB", "https://github.com/oiltea94/bruno-license-lab", False),
-]
-
 CARDS = [
     {
         "cid": "bruno-license-lab",
@@ -274,22 +267,6 @@ def build_hero(mode: str, p: dict[str, str]) -> str:
 </svg>'''
 
 
-def build_button(label: str, primary: bool, alt_idx: int, p: dict[str, str]) -> str:
-    w = max(118, int(len(label) * 7.2) + 38)
-    h = 30
-    shadow_col = p["secondary"] if primary or alt_idx % 2 == 1 else p["accent"]
-    box_fill = p["accent"] if primary else p["surface"]
-    fg = p["accentFg"] if primary else p["ink"]
-    mark_col = p["accentFg"] if primary else (p["secondary"] if alt_idx % 2 == 1 else p["accent"])
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{esc(label)}">
-  <title>{esc(label)}</title>
-  <rect x="3" y="3" width="{w - 4}" height="25.5" fill="{shadow_col}" fill-opacity="0.88"/>
-  <rect x="0.5" y="0.5" width="{w - 4}" height="25.5" fill="{box_fill}" stroke="{p["border"]}" stroke-width="1.2"/>
-  {reg_mark(13.5, 13.2, 3, mark_col)}
-  <text x="25" y="16.8" font-family="{FONT_MONO}" font-size="10.2" font-weight="700" fill="{fg}">{esc(label)}</text>
-</svg>'''
-
-
 def build_section(plate: str, title: str, right: str, mode: str, sec_id: str, p: dict[str, str]) -> str:
     w, h = 846, 40
     pat_id = f"ht-sec-{sec_id}-{mode}"
@@ -456,11 +433,6 @@ def build_readme() -> str:
     hero = picture("assets/hero-light.svg", "assets/hero-dark.svg", "oiltea94 Risograph Overprint Poster", "100%")
     sec_work = picture("assets/sec-work-light.svg", "assets/sec-work-dark.svg", "Selected works section", "100%")
     sec_activity = picture("assets/sec-activity-light.svg", "assets/sec-activity-dark.svg", "Contribution ledger section", "100%")
-    button_html = []
-    for bid, label, url, _ in BUTTONS:
-        button_html.append(
-            f'<a href="{url}">' + picture(f"assets/btn-{bid}-light.svg", f"assets/btn-{bid}-dark.svg", label, None, "30") + '</a>'
-        )
     card_rows = []
     for i in range(0, len(CARDS), 2):
         row_cards = CARDS[i:i + 2]
@@ -472,10 +444,6 @@ def build_readme() -> str:
         card_rows.append('<p align="center">' + ' '.join(parts) + '</p>')
     return f'''<p align="center">
 {hero}
-</p>
-
-<p align="center">
-{' '.join(button_html)}
 </p>
 
 <p align="center">
@@ -557,8 +525,6 @@ def main() -> None:
         }
         for row_idx in range(1, BENTO_ROWS + 1):
             outputs[f'bento-row-{row_idx}'] = build_bento_row(row_idx, mode, palette)
-        for idx, (bid, label, url, primary) in enumerate(BUTTONS):
-            outputs[f'btn-{bid}'] = build_button(label, primary, idx, palette)
         for idx, card in enumerate(CARDS):
             outputs[f'card-{card["cid"]}'] = build_card(idx, card, mode, palette)
         for name, svg in outputs.items():

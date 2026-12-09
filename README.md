@@ -6,22 +6,6 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/oiltea94"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/btn-profile-dark.svg">
-  <img src="assets/btn-profile-light.svg" alt="GITHUB PROFILE" height="30">
-</picture></a> <a href="https://github.com/oiltea94/dbeaver-license"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/btn-dbeaver-dark.svg">
-  <img src="assets/btn-dbeaver-light.svg" alt="DBEAVER LICENSE" height="30">
-</picture></a> <a href="https://github.com/oiltea94/agent-skill-localizer"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/btn-skills-dark.svg">
-  <img src="assets/btn-skills-light.svg" alt="AGENT SKILLS" height="30">
-</picture></a> <a href="https://github.com/oiltea94/bruno-license-lab"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/btn-bruno-dark.svg">
-  <img src="assets/btn-bruno-light.svg" alt="BRUNO LAB" height="30">
-</picture></a>
-</p>
-
-<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/sec-work-dark.svg">
   <img src="assets/sec-work-light.svg" alt="Selected works section" width="100%">
