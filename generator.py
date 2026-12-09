@@ -67,14 +67,14 @@ BUTTONS = [
 
 CARDS = [
     {
-        "cid": "dbeaver-license",
-        "name": "DBeaver License",
+        "cid": "bruno-license-lab",
+        "name": "Bruno License Lab",
         "num": "01",
-        "tag": "DBEAVER",
-        "d1": "Cross-platform Java GUI/CLI tool for DBeaver license",
-        "d2": "generation, import, and backup with EN/ZH UI.",
-        "stack": "Java · 24 ★ · 13 forks",
-        "url": "https://github.com/oiltea94/dbeaver-license",
+        "tag": "BRUNO LAB",
+        "d1": "Self-hosted Bruno license protocol lab for activation,",
+        "d2": "verification, and refresh, locally or on Cloudflare.",
+        "stack": "JavaScript · 1 ★",
+        "url": "https://github.com/oiltea94/bruno-license-lab",
     },
     {
         "cid": "dbeaver-license-tool",
@@ -97,19 +97,9 @@ CARDS = [
         "url": "https://github.com/oiltea94/agent-skill-localizer",
     },
     {
-        "cid": "bruno-license-lab",
-        "name": "Bruno License Lab",
-        "num": "04",
-        "tag": "BRUNO LAB",
-        "d1": "Self-hosted Bruno license protocol lab for activation,",
-        "d2": "verification, and refresh, locally or on Cloudflare.",
-        "stack": "JavaScript · 1 ★",
-        "url": "https://github.com/oiltea94/bruno-license-lab",
-    },
-    {
         "cid": "npp-formatter",
         "name": "NPP Formatter",
-        "num": "05",
+        "num": "04",
         "tag": "NOTEPAD++",
         "d1": "A configurable code formatter and text transformer",
         "d2": "plugin for Notepad++.",
@@ -119,12 +109,22 @@ CARDS = [
     {
         "cid": "npp-yaml-properties",
         "name": "NPP YAML Properties",
-        "num": "06",
+        "num": "05",
         "tag": "YAML ↔ PROPERTIES",
         "d1": "A Notepad++ plugin for YAML ↔ Java Properties conversion",
         "d2": "with automatic format detection.",
         "stack": "Python · 1 fork",
         "url": "https://github.com/oiltea94/npp-yaml-properties",
+    },
+    {
+        "cid": "3.jetbra.in",
+        "name": "3.jetbra.in",
+        "num": "06",
+        "tag": "MIRROR",
+        "d1": "A static mirror of 3.jetbra.in, automatically synced",
+        "d2": "and deployed to GitHub Pages.",
+        "stack": "HTML · 1 ★",
+        "url": "https://github.com/oiltea94/3.jetbra.in",
     },
 ]
 

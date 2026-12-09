@@ -46,9 +46,9 @@
 </picture>
 </p>
 
-<p align="center"><a href="https://github.com/oiltea94/dbeaver-license"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-dbeaver-license-dark.svg">
-  <img src="assets/card-dbeaver-license-light.svg" alt="DBeaver License project card" width="49%">
+<p align="center"><a href="https://github.com/oiltea94/bruno-license-lab"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-bruno-license-lab-dark.svg">
+  <img src="assets/card-bruno-license-lab-light.svg" alt="Bruno License Lab project card" width="49%">
 </picture></a> <a href="https://github.com/oiltea94/dbeaver-license-tool"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-dbeaver-license-tool-dark.svg">
   <img src="assets/card-dbeaver-license-tool-light.svg" alt="DBeaver License Tool project card" width="49%">
@@ -56,16 +56,16 @@
 <p align="center"><a href="https://github.com/oiltea94/agent-skill-localizer"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-agent-skill-localizer-dark.svg">
   <img src="assets/card-agent-skill-localizer-light.svg" alt="Agent Skill Localizer project card" width="49%">
-</picture></a> <a href="https://github.com/oiltea94/bruno-license-lab"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/card-bruno-license-lab-dark.svg">
-  <img src="assets/card-bruno-license-lab-light.svg" alt="Bruno License Lab project card" width="49%">
-</picture></a></p>
-<p align="center"><a href="https://github.com/oiltea94/npp-formatter"><picture>
+</picture></a> <a href="https://github.com/oiltea94/npp-formatter"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-npp-formatter-dark.svg">
   <img src="assets/card-npp-formatter-light.svg" alt="NPP Formatter project card" width="49%">
-</picture></a> <a href="https://github.com/oiltea94/npp-yaml-properties"><picture>
+</picture></a></p>
+<p align="center"><a href="https://github.com/oiltea94/npp-yaml-properties"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-npp-yaml-properties-dark.svg">
   <img src="assets/card-npp-yaml-properties-light.svg" alt="NPP YAML Properties project card" width="49%">
+</picture></a> <a href="https://github.com/oiltea94/3.jetbra.in"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-3.jetbra.in-dark.svg">
+  <img src="assets/card-3.jetbra.in-light.svg" alt="3.jetbra.in project card" width="49%">
 </picture></a></p>
 
 <p align="center">
