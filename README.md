@@ -7,8 +7,6 @@
 </picture>
 </p>
 
-<p align="center"><strong>oiltea94</strong> — Exploring open source, building small tools, and learning through collaboration.</p>
-
 <p align="center">
 <a href="https://github.com/oiltea94"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/btn-profile-dark.svg">
@@ -23,20 +21,6 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/btn-bruno-dark.svg">
   <img src="assets/btn-bruno-light.svg" alt="BRUNO LAB" height="30">
 </picture></a>
-</p>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/bento-row-1-dark.svg">
-  <img src="assets/bento-row-1-light.svg" alt="Bento row 1: pixel companion, hot brew, rainy compile" width="100%">
-</picture>
-</p>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/bento-row-2-dark.svg">
-  <img src="assets/bento-row-2-light.svg" alt="Bento row 2: pixel companion, hot brew, rainy compile" width="100%">
-</picture>
 </p>
 
 <p align="center">

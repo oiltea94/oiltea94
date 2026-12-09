@@ -128,7 +128,7 @@ CARDS = [
     },
 ]
 
-BENTO_ROWS = 2
+BENTO_ROWS = 0
 
 
 def esc(value: str) -> str:
@@ -454,8 +454,6 @@ def picture(light: str, dark: str, alt: str, width: str | None, height: str | No
 
 def build_readme() -> str:
     hero = picture("assets/hero-light.svg", "assets/hero-dark.svg", "oiltea94 Risograph Overprint Poster", "100%")
-    bento1 = picture("assets/bento-row-1-light.svg", "assets/bento-row-1-dark.svg", "Bento row 1: pixel companion, hot brew, rainy compile", "100%")
-    bento2 = picture("assets/bento-row-2-light.svg", "assets/bento-row-2-dark.svg", "Bento row 2: pixel companion, hot brew, rainy compile", "100%")
     sec_work = picture("assets/sec-work-light.svg", "assets/sec-work-dark.svg", "Selected works section", "100%")
     sec_activity = picture("assets/sec-activity-light.svg", "assets/sec-activity-dark.svg", "Contribution ledger section", "100%")
     button_html = []
@@ -478,18 +476,8 @@ def build_readme() -> str:
 {hero}
 </p>
 
-<p align="center"><strong>oiltea94</strong> — Exploring open source, building small tools, and learning through collaboration.</p>
-
 <p align="center">
 {' '.join(button_html)}
-</p>
-
-<p align="center">
-{bento1}
-</p>
-
-<p align="center">
-{bento2}
 </p>
 
 <p align="center">
