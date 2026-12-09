@@ -45,3 +45,11 @@
 <strong>13</strong> public repos · <strong>28</strong> stars · <strong>11</strong> followers · <strong>5</strong> languages<br>
 JavaScript · Java · Python · HTML · Kotlin
 </p>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oiltea94/oiltea94/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/oiltea94/oiltea94/output/github-contribution-grid-snake.svg">
+  <img src="https://raw.githubusercontent.com/oiltea94/oiltea94/output/github-contribution-grid-snake.svg" alt="oiltea94 contribution graph snake" width="100%">
+</picture>
+</p>
