@@ -52,10 +52,10 @@ PALETTES = {
 }
 
 METRICS = [
-    ("01 · REPOS", "13", "owned · public"),
-    ("02 · STARS", "28", "across public repos"),
-    ("03 · FOLLOWERS", "11", "network · 7 following"),
-    ("04 · LANGUAGES", "5", "JS · Java · Python · HTML"),
+    ("01 · REPOS / 仓库", "13", "owned · public / 自有公开"),
+    ("02 · STARS / 星标", "28", "public repos / 公开仓库"),
+    ("03 · FOLLOWERS / 关注者", "11", "network · 7 following / 网络"),
+    ("04 · LANGUAGES / 语言", "5", "JS · Java · Python · HTML"),
 ]
 
 CARDS = [
@@ -64,8 +64,8 @@ CARDS = [
         "name": "Bruno License Lab",
         "num": "01",
         "tag": "BRUNO LAB",
-        "d1": "Self-hosted Bruno license protocol lab for activation,",
-        "d2": "verification, and refresh, locally or on Cloudflare.",
+        "d1": "Self-hosted Bruno license protocol lab.",
+        "d2": "自托管 Bruno 许可证协议实验服务。",
         "stack": "JavaScript · 1 ★",
         "url": "https://github.com/oiltea94/bruno-license-lab",
     },
@@ -74,8 +74,8 @@ CARDS = [
         "name": "DBeaver License Tool",
         "num": "02",
         "tag": "DBEAVER TOOL",
-        "d1": "License generation, registration import, and backup",
-        "d2": "restore in a cross-platform Java GUI/CLI tool.",
+        "d1": "Cross-platform DBeaver license tool.",
+        "d2": "跨平台 DBeaver 授权工具。",
         "stack": "Java · 1 ★ · 1 fork",
         "url": "https://github.com/oiltea94/dbeaver-license-tool",
     },
@@ -84,8 +84,8 @@ CARDS = [
         "name": "Agent Skill Localizer",
         "num": "03",
         "tag": "AGENT SKILLS",
-        "d1": "Localize Agent Skill display names, descriptions,",
-        "d2": "and starter prompts without changing skills.",
+        "d1": "Localize Agent Skill metadata and prompts.",
+        "d2": "本地化 Agent Skill 元数据与提示。",
         "stack": "Skills · localization",
         "url": "https://github.com/oiltea94/agent-skill-localizer",
     },
@@ -94,8 +94,8 @@ CARDS = [
         "name": "NPP Formatter",
         "num": "04",
         "tag": "NOTEPAD++",
-        "d1": "A configurable code formatter and text transformer",
-        "d2": "plugin for Notepad++.",
+        "d1": "Configurable Notepad++ formatter plugin.",
+        "d2": "可配置的 Notepad++ 格式化插件。",
         "stack": "Python · 1 fork",
         "url": "https://github.com/oiltea94/npp-formatter",
     },
@@ -104,8 +104,8 @@ CARDS = [
         "name": "NPP YAML Properties",
         "num": "05",
         "tag": "YAML ↔ PROPERTIES",
-        "d1": "A Notepad++ plugin for YAML ↔ Java Properties conversion",
-        "d2": "with automatic format detection.",
+        "d1": "YAML ↔ Java Properties converter for Notepad++.",
+        "d2": "Notepad++ 的 YAML ↔ Properties 转换插件。",
         "stack": "Python · 1 fork",
         "url": "https://github.com/oiltea94/npp-yaml-properties",
     },
@@ -114,8 +114,8 @@ CARDS = [
         "name": "3.jetbra.in",
         "num": "06",
         "tag": "MIRROR",
-        "d1": "A static mirror of 3.jetbra.in, automatically synced",
-        "d2": "and deployed to GitHub Pages.",
+        "d1": "Static mirror of 3.jetbra.in.",
+        "d2": "3.jetbra.in 的静态镜像。",
         "stack": "HTML · 1 ★",
         "url": "https://github.com/oiltea94/3.jetbra.in",
     },
@@ -179,7 +179,7 @@ def build_hero(mode: str, p: dict[str, str]) -> str:
     uid = f"hero-{mode}"
     pat_main = f"ht-hero-a-{mode}"
     pat_sec = f"ht-hero-b-{mode}"
-    plate_spec = "PLATE A: COBALT · PLATE B: CORAL" if mode == "light" else "PLATE A: CYAN · PLATE B: PINK"
+    plate_spec = "PLATE A: COBALT · PLATE B: CORAL / 钴蓝 × 珊瑚红" if mode == "light" else "PLATE A: CYAN · PLATE B: PINK / 荧光青 × 霓虹粉"
     ht_a_op = 0.24 if mode == "light" else 0.22
     ht_b_op = 0.16 if mode == "light" else 0.16
     corners = (
@@ -213,8 +213,8 @@ def build_hero(mode: str, p: dict[str, str]) -> str:
             f'<rect x="{sx + 1.5:.1f}" y="191.5" width="16" height="7" fill="{p["ink"]}" fill-opacity="0.22"/>'
             f'<rect x="{sx}" y="190" width="16" height="7" fill="{sc}"/>'
         )
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="oiltea94 Risograph Overprint Poster">
-  <title>oiltea94 — Risograph Overprint Poster</title>
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="oiltea94 Risograph Overprint Poster / 孔版错位叠印海报">
+  <title>oiltea94 — Risograph Overprint Poster / 孔版错位叠印海报</title>
   <defs>
     {halftone_pattern(pat_main, p["accent"], ht_a_op, step=8, radius=1.35)}
     {halftone_pattern(pat_sec, p["secondary"], ht_b_op, step=10, radius=1.25)}
@@ -236,13 +236,14 @@ def build_hero(mode: str, p: dict[str, str]) -> str:
   <text x="808" y="39" text-anchor="end" font-family="{FONT_MONO}" font-size="8.8" font-weight="700" letter-spacing="0.7" fill="{p["sub"]}">{esc(plate_spec)}</text>
   <rect x="40.5" y="62.5" width="224" height="19" fill="{p["secondary"]}" fill-opacity="0.82"/>
   <rect x="38" y="60" width="224" height="19" fill="{p["accent"]}" stroke="{p["border"]}" stroke-width="1"/>
-  <text x="48" y="73" font-family="{FONT_MONO}" font-size="9.0" font-weight="700" letter-spacing="0.8" fill="{p["accentFg"]}">GITHUB · OPEN SOURCE · EARTH</text>
+  <text x="48" y="73" font-family="{FONT_MONO}" font-size="9.0" font-weight="700" letter-spacing="0.8" fill="{p["accentFg"]}">GITHUB · OPEN SOURCE · 开源协作</text>
   <text x="40.5" y="133.5" font-family="{FONT_DISPLAY}" font-size="52" font-weight="900" letter-spacing="-0.6" fill="{p["secondary"]}" fill-opacity="0.78">OILTEA94</text>
   <text x="38" y="131" font-family="{FONT_DISPLAY}" font-size="52" font-weight="900" letter-spacing="-0.6" fill="{p["accent"]}">OILTEA94<tspan fill="{p["ink"]}">.</tspan></text>
-  <text x="38" y="156" font-family="{FONT_SANS}" font-size="12.8" font-weight="600" fill="{p["ink"]}">Exploring open source, building small tools, and learning through collaboration.</text>
-  <text x="38" y="177" font-family="{FONT_MONO}" font-size="10" font-weight="600" fill="{p["sub"]}">STACK · JavaScript · Java · Python · HTML · Kotlin</text>
+  <text x="38" y="152" font-family="{FONT_SANS}" font-size="12.2" font-weight="600" fill="{p["ink"]}">Exploring open source, building small tools, and learning through collaboration.</text>
+  <text x="38" y="170" font-family="{FONT_SANS}" font-size="11.4" font-weight="600" fill="{p["ink"]}">探索开源、构建小工具，并通过协作学习。</text>
+  <text x="38" y="188" font-family="{FONT_MONO}" font-size="9.4" font-weight="600" fill="{p["sub"]}">STACK / 技术栈 · JavaScript · Java · Python · HTML · Kotlin</text>
   {''.join(swatch_svg)}
-  <text x="142" y="197" font-family="{FONT_MONO}" font-size="8.2" font-weight="700" letter-spacing="0.7" fill="{p["sub"]}">PASS 01/02 · 846PX GRID</text>
+  <text x="142" y="197" font-family="{FONT_MONO}" font-size="8.2" font-weight="700" letter-spacing="0.7" fill="{p["sub"]}">PASS 01/02 · 846PX / 网格</text>
   <g aria-hidden="true">
     <circle cx="692" cy="122" r="56" fill="none" stroke="{p["border"]}" stroke-opacity="0.5" stroke-dasharray="3 4" stroke-width="1"/>
     <line x1="628" y1="122" x2="756" y2="122" stroke="{p["border"]}" stroke-opacity="0.28" stroke-width="0.9"/>
@@ -430,16 +431,16 @@ def picture(light: str, dark: str, alt: str, width: str | None, height: str | No
 
 
 def build_readme() -> str:
-    hero = picture("assets/hero-light.svg", "assets/hero-dark.svg", "oiltea94 Risograph Overprint Poster", "100%")
-    sec_work = picture("assets/sec-work-light.svg", "assets/sec-work-dark.svg", "Selected works section", "100%")
-    sec_activity = picture("assets/sec-activity-light.svg", "assets/sec-activity-dark.svg", "Contribution ledger section", "100%")
+    hero = picture("assets/hero-light.svg", "assets/hero-dark.svg", "oiltea94 Risograph Overprint Poster / 孔版错位叠印海报", "100%")
+    sec_work = picture("assets/sec-work-light.svg", "assets/sec-work-dark.svg", "Selected works section / 精选作品", "100%")
+    sec_activity = picture("assets/sec-activity-light.svg", "assets/sec-activity-dark.svg", "Contribution ledger section / 贡献档案", "100%")
     card_rows = []
     for i in range(0, len(CARDS), 2):
         row_cards = CARDS[i:i + 2]
         parts = []
         for card in row_cards:
             parts.append(
-                f'<a href="{card["url"]}">' + picture(f"assets/card-{card['cid']}-light.svg", f"assets/card-{card['cid']}-dark.svg", f"{card['name']} project card", "49%") + '</a>'
+                f'<a href="{card["url"]}">' + picture(f"assets/card-{card['cid']}-light.svg", f"assets/card-{card['cid']}-dark.svg", f"{card['name']} project card / 项目卡片", "49%") + '</a>'
             )
         card_rows.append('<p align="center">' + ' '.join(parts) + '</p>')
     return f'''<p align="center">
@@ -457,7 +458,7 @@ def build_readme() -> str:
 </p>
 
 <p align="center">
-<strong>13</strong> public repos · <strong>28</strong> stars · <strong>11</strong> followers · <strong>5</strong> languages<br>
+<strong>13</strong> public repos / 公开仓库 · <strong>28</strong> stars / 星标 · <strong>11</strong> followers / 关注者 · <strong>5</strong> languages / 语言<br>
 JavaScript · Java · Python · HTML · Kotlin
 </p>
 
@@ -465,7 +466,7 @@ JavaScript · Java · Python · HTML · Kotlin
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oiltea94/oiltea94/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/oiltea94/oiltea94/output/github-contribution-grid-snake.svg">
-  <img src="https://raw.githubusercontent.com/oiltea94/oiltea94/output/github-contribution-grid-snake.svg" alt="oiltea94 contribution graph snake" width="100%">
+  <img src="https://raw.githubusercontent.com/oiltea94/oiltea94/output/github-contribution-grid-snake.svg" alt="oiltea94 contribution graph snake / 贡献图贪吃蛇" width="100%">
 </picture>
 </p>
 '''
@@ -528,8 +529,8 @@ def main() -> None:
     for mode, palette in PALETTES.items():
         outputs = {
             'hero': build_hero(mode, palette),
-            'sec-work': build_section('+ PLATE 01', 'SELECTED WORKS', '06 ART PRINTS', mode, 'work', palette),
-            'sec-activity': build_section('+ PLATE 02', 'CONTRIBUTION LEDGER', '13 REPOS · 28 STARS', mode, 'activity', palette),
+            'sec-work': build_section('+ PLATE 01', 'SELECTED WORKS / 精选作品', '06 ART PRINTS / 六幅版画', mode, 'work', palette),
+            'sec-activity': build_section('+ PLATE 02', 'CONTRIBUTION LEDGER / 贡献档案', '13 REPOS · 28 STARS / 仓库 · 星标', mode, 'activity', palette),
         }
         for row_idx in range(1, BENTO_ROWS + 1):
             outputs[f'bento-row-{row_idx}'] = build_bento_row(row_idx, mode, palette)
