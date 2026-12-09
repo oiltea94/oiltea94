@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="146" height="30" viewBox="0 0 146 30" role="img" aria-label="DBEAVER LICENSE">
+  <title>DBEAVER LICENSE</title>
+  <rect x="3" y="3" width="142" height="25.5" fill="#FF4F5E" fill-opacity="0.88"/>
+  <rect x="0.5" y="0.5" width="142" height="25.5" fill="#FDFBF5" stroke="#17203B" stroke-width="1.2"/>
+  <g aria-hidden="true"><circle cx="13.5" cy="13.2" r="3.0" fill="none" stroke="#FF4F5E" stroke-width="1"/><line x1="7.9" y1="13.2" x2="19.1" y2="13.2" stroke="#FF4F5E" stroke-width="1"/><line x1="13.5" y1="7.6" x2="13.5" y2="18.8" stroke="#FF4F5E" stroke-width="1"/><circle cx="13.5" cy="13.2" r="1.1" fill="#FF4F5E"/></g>
+  <text x="25" y="16.8" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.2" font-weight="700" fill="#17203B">DBEAVER LICENSE</text>
+</svg>
