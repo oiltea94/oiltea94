@@ -36,6 +36,13 @@
 
 <p align="center">
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/live-recent-activity-dark.svg">
+  <img src="assets/live-recent-activity-light.svg" alt="Recent activity / 近期动态" width="100%">
+</picture>
+</p>
+
+<p align="center">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/sec-activity-dark.svg">
   <img src="assets/sec-activity-light.svg" alt="Contribution ledger section / 贡献档案" width="100%">
 </picture>
