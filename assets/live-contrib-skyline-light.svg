@@ -3,7 +3,7 @@
     <pattern id="riso-lsky-riso-duotone-light-c4" width="6" height="6" patternUnits="userSpaceOnUse">
       <circle cx="3" cy="3" r="0.85" fill="#C9D7EA" fill-opacity="0.65"/>
     </pattern></defs>
-
+  
   <rect x="2.5" y="2.5" width="843" height="157" fill="#FF4F5E" fill-opacity="0.22"/>
   <rect x="0.5" y="0.5" width="843" height="157" fill="#F8F3E8" stroke="#17203B" stroke-width="1.2"/>
   <rect x="1" y="1" width="842" height="24" fill="url(#riso-lsky-riso-duotone-light-c4)"/>
