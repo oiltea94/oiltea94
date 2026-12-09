@@ -1391,15 +1391,15 @@ def render_contribution_snake_svg(data: dict, theme_id: str, mode: str, span: in
 </svg>"""
 
 
-def render_contrib_skyline_svg(data: dict, theme_id: str, mode: str, span: int, accent: str, animated: bool) -> str:
+def render_contrib_skyline_svg(data: dict, theme_id: str, mode: str, span: int, accent: str, animated: bool, weeks: int = 18, total_commits: int | None = None) -> str:
     t = resolve_tokens(theme_id, mode, accent)
     w = col_span_to_px(max(3, min(4, span)))
     h = 160
     uid = f"lsky-{theme_id}-{mode}-c{span}"
     handle = str(data.get("username") or "developer")
-    total = int(data.get("total") or 0)
+    total = int(total_commits) if total_commits is not None else int(data.get("total") or 0)
     full_grid = data.get("grid") or demo_contrib_grid(handle)
-    weeks = 18 if span >= 4 else 14
+    weeks = max(1, min(53, int(weeks)))
     slice_grid = full_grid[-weeks:]
     _snake_col, dots = resolve_snake_palette(theme_id, mode, t, accent)
     defs, chrome, top, pad = render_theme_frame(
@@ -1407,12 +1407,12 @@ def render_contrib_skyline_svg(data: dict, theme_id: str, mode: str, span: int, 
     )
 
     dx = 16.5 if span >= 4 else 13.8
-    dy = 6.4 if span >= 4 else 5.6
+    dy = 5.6 if span >= 4 else 4.8
     row_dx = -11.5
-    row_dy = 6.2
+    row_dy = 5.2
     grid_span_x = (weeks - 1) * dx + 6 * row_dx
     origin_x = round(w / 2 - grid_span_x / 2) + 8
-    origin_y = top + 34
+    origin_y = top + 2
 
     polys: list[str] = []
     for c in range(weeks):
@@ -1695,7 +1695,16 @@ def generate_one(wid: str, span: int, theme_id: str, mode: str, args: argparse.N
     if wid == "contrib-skyline":
         if "snake" not in cache:
             cache["snake"] = fetch_contribution_snake(args.username, token, args.demo)
-        return render_contrib_skyline_svg(cache["snake"], theme_id, mode, span, args.accent, animated)
+        return render_contrib_skyline_svg(
+            cache["snake"],
+            theme_id,
+            mode,
+            span,
+            args.accent,
+            animated,
+            weeks=getattr(args, "weeks", 18),
+            total_commits=getattr(args, "total_commits", None),
+        )
     if wid == "commit-streak":
         if "snake" not in cache:
             cache["snake"] = fetch_contribution_snake(args.username, token, args.demo)
@@ -1719,6 +1728,8 @@ def main() -> None:
     parser.add_argument("--tz-offset", type=int, default=8)
     parser.add_argument("--rss-url", default="")
     parser.add_argument("--accent", default="")
+    parser.add_argument("--weeks", type=int, default=18, help="Contrib-skyline week window (1-53).")
+    parser.add_argument("--total-commits", type=int, default=None, help="Optional fixed contrib-skyline commit total.")
     parser.add_argument("--static", action="store_true")
     parser.add_argument("--out-dir", default="assets")
     parser.add_argument("--demo", action="store_true", help="Use deterministic demo data (offline).")

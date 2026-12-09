@@ -60,3 +60,10 @@ JavaScript · Java · Python · HTML · Kotlin
   <img src="https://raw.githubusercontent.com/oiltea94/oiltea94/output/github-contribution-grid-snake.svg" alt="oiltea94 contribution graph snake / 贡献图贪吃蛇" width="100%">
 </picture>
 </p>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/live-contrib-skyline-dark.svg">
+  <img src="assets/live-contrib-skyline-light.svg" alt="3D contribution skyline / 3D 贡献天际线" width="100%">
+</picture>
+</p>

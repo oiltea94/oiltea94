@@ -2,7 +2,7 @@ name: Update GitSkins Live Widgets
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "0 0 * * *"
   workflow_dispatch:
 
 permissions:
@@ -20,22 +20,24 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate riso-duotone recent activity
+      - name: Generate riso-duotone live widgets
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python scripts/generate_live_widgets.py \
             --username "${{ github.repository_owner }}" \
             --theme "riso-duotone" \
-            --widgets "recent-activity:4" \
+            --widgets "recent-activity:4,contrib-skyline:4" \
+            --weeks "17" \
+            --total-commits "200" \
             --out-dir "assets"
 
       - name: Commit and push updated SVGs if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/live-recent-activity-light.svg assets/live-recent-activity-dark.svg
+          git add assets/live-recent-activity-light.svg assets/live-recent-activity-dark.svg assets/live-contrib-skyline-light.svg assets/live-contrib-skyline-dark.svg
           if ! git diff --cached --quiet; then
-            git commit -m "chore(gitskins): refresh recent activity widget"
+            git commit -m "chore(gitskins): refresh live profile widgets"
             git push
           fi

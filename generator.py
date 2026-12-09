@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """Generate the oiltea94 Risograph Overprint Poster GitHub profile suite."""
 
 from __future__ import annotations
@@ -435,6 +435,7 @@ def build_readme() -> str:
     sec_work = picture("assets/sec-work-light.svg", "assets/sec-work-dark.svg", "Selected works section / 精选作品", "100%")
     sec_activity = picture("assets/sec-activity-light.svg", "assets/sec-activity-dark.svg", "Contribution ledger section / 贡献档案", "100%")
     live_activity = picture("assets/live-recent-activity-light.svg", "assets/live-recent-activity-dark.svg", "Recent activity / 近期动态", "100%")
+    live_contrib_skyline = picture("assets/live-contrib-skyline-light.svg", "assets/live-contrib-skyline-dark.svg", "3D contribution skyline / 3D 贡献天际线", "100%")
     card_rows = []
     for i in range(0, len(CARDS), 2):
         row_cards = CARDS[i:i + 2]
@@ -473,6 +474,10 @@ JavaScript · Java · Python · HTML · Kotlin
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/oiltea94/oiltea94/output/github-contribution-grid-snake.svg">
   <img src="https://raw.githubusercontent.com/oiltea94/oiltea94/output/github-contribution-grid-snake.svg" alt="oiltea94 contribution graph snake / 贡献图贪吃蛇" width="100%">
 </picture>
+</p>
+
+<p align="center">
+{live_contrib_skyline}
 </p>
 '''
 
