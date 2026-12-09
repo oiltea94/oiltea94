@@ -470,9 +470,7 @@ def build_readme() -> str:
                 f'<a href="{card["url"]}">' + picture(f"assets/card-{card['cid']}-light.svg", f"assets/card-{card['cid']}-dark.svg", f"{card['name']} project card", "49%") + '</a>'
             )
         card_rows.append('<p align="center">' + ' '.join(parts) + '</p>')
-    return f'''# oiltea94
-
-<p align="center">
+    return f'''<p align="center">
 {hero}
 </p>
 
