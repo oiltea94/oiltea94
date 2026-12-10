@@ -449,14 +449,14 @@ def build_readme() -> str:
 </p>
 
 <p align="center">
-{sec_work}
+{sec_activity}
 </p>
 
 {chr(10).join(card_rows)}
 
 
 <p align="center">
-{sec_activity}
+{sec_work}
 </p>
 
 

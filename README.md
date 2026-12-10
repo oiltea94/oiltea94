@@ -7,8 +7,8 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/sec-work-dark.svg">
-  <img src="assets/sec-work-light.svg" alt="Selected works section / 精选作品" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sec-activity-dark.svg">
+  <img src="assets/sec-activity-light.svg" alt="Contribution ledger section / 贡献档案" width="100%">
 </picture>
 </p>
 
@@ -37,8 +37,8 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/sec-activity-dark.svg">
-  <img src="assets/sec-activity-light.svg" alt="Contribution ledger section / 贡献档案" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sec-work-dark.svg">
+  <img src="assets/sec-work-light.svg" alt="Selected works section / 精选作品" width="100%">
 </picture>
 </p>
 
