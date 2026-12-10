@@ -433,7 +433,6 @@ def picture(light: str, dark: str, alt: str, width: str | None, height: str | No
 def build_readme() -> str:
     hero = picture("assets/hero-light.svg", "assets/hero-dark.svg", "oiltea94 Risograph Overprint Poster / 孔版错位叠印海报", "100%")
     sec_work = picture("assets/sec-work-light.svg", "assets/sec-work-dark.svg", "Selected works section / 精选作品", "100%")
-    sec_activity = picture("assets/sec-activity-light.svg", "assets/sec-activity-dark.svg", "Contribution ledger section / 贡献档案", "100%")
     live_activity = picture("assets/live-recent-activity-light.svg", "assets/live-recent-activity-dark.svg", "Recent activity / 近期动态", "100%")
     live_contrib_skyline = picture("assets/live-contrib-skyline-light.svg", "assets/live-contrib-skyline-dark.svg", "3D contribution skyline / 3D 贡献天际线", "100%")
     card_rows = []
@@ -459,9 +458,6 @@ def build_readme() -> str:
 {live_activity}
 </p>
 
-<p align="center">
-{sec_activity}
-</p>
 
 <p align="center">
 <strong>13</strong> public repos / 公开仓库 · <strong>28</strong> stars / 星标 · <strong>11</strong> followers / 关注者 · <strong>5</strong> languages / 语言<br>
@@ -536,7 +532,6 @@ def main() -> None:
         outputs = {
             'hero': build_hero(mode, palette),
             'sec-work': build_section('+ PLATE 01', 'SELECTED WORKS / 精选作品', '06 ART PRINTS / 六幅版画', mode, 'work', palette),
-            'sec-activity': build_section('+ PLATE 02', 'CONTRIBUTION LEDGER / 贡献档案', '13 REPOS · 28 STARS / 仓库 · 星标', mode, 'activity', palette),
         }
         for row_idx in range(1, BENTO_ROWS + 1):
             outputs[f'bento-row-{row_idx}'] = build_bento_row(row_idx, mode, palette)

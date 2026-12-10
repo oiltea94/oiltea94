@@ -41,12 +41,6 @@
 </picture>
 </p>
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/sec-activity-dark.svg">
-  <img src="assets/sec-activity-light.svg" alt="Contribution ledger section / 贡献档案" width="100%">
-</picture>
-</p>
 
 <p align="center">
 <strong>13</strong> public repos / 公开仓库 · <strong>28</strong> stars / 星标 · <strong>11</strong> followers / 关注者 · <strong>5</strong> languages / 语言<br>
