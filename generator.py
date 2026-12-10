@@ -449,18 +449,18 @@ def build_readme() -> str:
 </p>
 
 <p align="center">
+{sec_work}
+</p>
+
+{chr(10).join(card_rows)}
+
+<p align="center">
 {sec_activity}
 </p>
 
 <p align="center">
 {live_contrib_skyline}
 </p>
-
-<p align="center">
-{sec_work}
-</p>
-
-{chr(10).join(card_rows)}
 '''
 
 
