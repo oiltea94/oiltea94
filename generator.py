@@ -434,7 +434,6 @@ def build_readme() -> str:
     hero = picture("assets/hero-light.svg", "assets/hero-dark.svg", "oiltea94 Risograph Overprint Poster / 孔版错位叠印海报", "100%")
     sec_work = picture("assets/sec-work-light.svg", "assets/sec-work-dark.svg", "Selected works section / 精选作品", "100%")
     sec_activity = picture("assets/sec-activity-light.svg", "assets/sec-activity-dark.svg", "Contribution ledger section / 贡献档案", "100%")
-    live_activity = picture("assets/live-recent-activity-light.svg", "assets/live-recent-activity-dark.svg", "Recent activity / 近期动态", "100%")
     live_contrib_skyline = picture("assets/live-contrib-skyline-light.svg", "assets/live-contrib-skyline-dark.svg", "3D contribution skyline / 3D 贡献天际线", "100%")
     card_rows = []
     for i in range(0, len(CARDS), 2):
@@ -455,9 +454,6 @@ def build_readme() -> str:
 
 {chr(10).join(card_rows)}
 
-<p align="center">
-{live_activity}
-</p>
 
 <p align="center">
 {sec_activity}
@@ -512,10 +508,7 @@ def validate_outputs() -> None:
             last_media = before.rfind('@media')
             assert last_media != -1, f'unguarded keyframes in {path.name}'
             assert 'prefers-reduced-motion' in text[last_media:pos], f'unguarded keyframes in {path.name}'
-        allowed_live_tokens = {'furina-he', 'cloudlink', 'openpet'}
         for token in banned:
-            if path.name.startswith('live-recent-activity-') and token.lower() in allowed_live_tokens:
-                continue
             assert token.lower() not in text.lower(), f'demo token {token} found in {path.name}'
     readme = README_PATH.read_text(encoding='utf-8')
     for token in banned:
