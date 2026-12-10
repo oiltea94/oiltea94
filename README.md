@@ -12,6 +12,20 @@
 </picture>
 </p>
 
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/live-contrib-skyline-dark.svg">
+  <img src="assets/live-contrib-skyline-light.svg" alt="3D contribution skyline / 3D 贡献天际线" width="100%">
+</picture>
+</p>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sec-work-dark.svg">
+  <img src="assets/sec-work-light.svg" alt="Selected works section / 精选作品" width="100%">
+</picture>
+</p>
+
 <p align="center"><a href="https://github.com/oiltea94/bruno-license-lab"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-bruno-license-lab-dark.svg">
   <img src="assets/card-bruno-license-lab-light.svg" alt="Bruno License Lab project card / 项目卡片" width="49%">
@@ -33,19 +47,3 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-3.jetbra.in-dark.svg">
   <img src="assets/card-3.jetbra.in-light.svg" alt="3.jetbra.in project card / 项目卡片" width="49%">
 </picture></a></p>
-
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/sec-work-dark.svg">
-  <img src="assets/sec-work-light.svg" alt="Selected works section / 精选作品" width="100%">
-</picture>
-</p>
-
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/live-contrib-skyline-dark.svg">
-  <img src="assets/live-contrib-skyline-light.svg" alt="3D contribution skyline / 3D 贡献天际线" width="100%">
-</picture>
-</p>
